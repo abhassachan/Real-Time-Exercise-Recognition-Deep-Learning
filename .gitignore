@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+exercise_videos/
+*.mp4
+*.avi
+*.mov
